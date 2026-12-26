@@ -1,0 +1,35 @@
+LIGAMENT STRESS-STRAIN ANALYZER REPORT
+
+AIM AND BACKGROUND
+To calculate the stiffness and strength of a ligament from test data using
+Python. Ligaments connect bone to bone. Stretching one gives a stress-strain
+curve with a curved start, a fairly straight middle and then failure.
+
+METHOD
+The program uses made-up practice data for a ligament 30 mm long with a
+44 mm^2 cross-section. It uses only standard Python.
+1. Create strain values from 0 to 17% and the matching stress values.
+2. Calculate force (stress x area) and extension (strain x length).
+3. Fit straight lines between 4% and 10% strain to get Young's modulus
+   and stiffness.
+4. Take the highest point as ultimate strength and maximum load.
+5. Save the results to results.csv and draw the curve.
+
+RESULTS
+Young's modulus:    300 MPa
+Stiffness:          440 N/mm
+Ultimate strength:  31.5 MPa
+Maximum load:       1386 N
+Strain at peak:     12%
+(Attach your screenshot of the graph.)
+
+DISCUSSION AND LIMITATIONS
+Young's modulus describes the material, while stiffness also depends on length
+and area. The program recovers the 300 MPa slope built into the practice data,
+which shows the calculation works.
+- The data is made up, so the results say nothing about a real ACL.
+- The straight region (4% to 10%) is chosen by hand.
+- Real ligaments also depend on loading speed, age and testing conditions.
+
+NEXT STEP
+Use published or laboratory test data and compare healthy and injured ligaments.
